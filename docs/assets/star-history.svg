@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
   <title id="title">11Yuxuanyang/million-ai-editor GitHub Star Trend</title>
-  <desc id="desc">Cumulative GitHub stars from 2026-08-25 to 2026-12-09: 20</desc>
+  <desc id="desc">Cumulative GitHub stars from 2026-08-25 to 2026-12-10: 20</desc>
   <style>
     .title { fill: #f5f5f2; font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     .meta { fill: #9b9b96; font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -13,9 +13,9 @@
   <text x="926" y="38" text-anchor="end" class="title">20 ★</text>
   <line x1="74" y1="302.0" x2="926" y2="302.0" class="grid"/><line x1="74" y1="246.0" x2="926" y2="246.0" class="grid"/><line x1="74" y1="190.0" x2="926" y2="190.0" class="grid"/><line x1="74" y1="134.0" x2="926" y2="134.0" class="grid"/><line x1="74" y1="78.0" x2="926" y2="78.0" class="grid"/>
   <text x="58" y="307.0" text-anchor="end" class="axis">0</text><text x="58" y="251.0" text-anchor="end" class="axis">5</text><text x="58" y="195.0" text-anchor="end" class="axis">10</text><text x="58" y="139.0" text-anchor="end" class="axis">15</text><text x="58" y="83.0" text-anchor="end" class="axis">20</text>
-  <polyline points="74.0,302.0 98.1,290.8 114.2,279.6 122.2,268.4 138.3,257.2 162.4,234.8 226.7,223.6 355.3,212.4 387.5,201.2 419.6,190.0 427.7,178.8 451.8,167.6 483.9,156.4 500.0,145.2 596.5,134.0 620.6,122.8 652.7,111.6 660.8,100.4 741.1,89.2 909.9,78.0 926.0,78.0" fill="none" stroke="#d8ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="74.0,302.0 97.9,290.8 113.8,279.6 121.8,268.4 137.7,257.2 161.6,234.8 225.3,223.6 352.7,212.4 384.5,201.2 416.4,190.0 424.4,178.8 448.2,167.6 480.1,156.4 496.0,145.2 591.6,134.0 615.5,122.8 647.3,111.6 655.3,100.4 734.9,89.2 902.1,78.0 926.0,78.0" fill="none" stroke="#d8ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="926.0" cy="78.0" r="6" fill="#d8ff00"/>
   <text x="74" y="336" class="axis">2026-08-25</text>
-  <text x="926" y="336" text-anchor="end" class="axis">2026-12-09</text>
+  <text x="926" y="336" text-anchor="end" class="axis">2026-12-10</text>
   <text x="480.0" y="336" text-anchor="middle" class="axis">Updated daily by GitHub Actions</text>
 </svg>
