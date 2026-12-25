@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
   <title id="title">11Yuxuanyang/million-ai-editor GitHub Star Trend</title>
-  <desc id="desc">Cumulative GitHub stars from 2026-08-25 to 2026-12-25: 22</desc>
+  <desc id="desc">Cumulative GitHub stars from 2026-08-25 to 2026-12-25: 23</desc>
   <style>
     .title { fill: #f5f5f2; font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     .meta { fill: #9b9b96; font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -10,10 +10,10 @@
   <rect width="100%" height="100%" rx="8" fill="#11110f"/>
   <text x="74" y="38" class="title">Star 趋势 / History</text>
   <text x="74" y="61" class="meta">11Yuxuanyang/million-ai-editor</text>
-  <text x="926" y="38" text-anchor="end" class="title">22 ★</text>
-  <line x1="74" y1="302.0" x2="926" y2="302.0" class="grid"/><line x1="74" y1="240.9" x2="926" y2="240.9" class="grid"/><line x1="74" y1="190.0" x2="926" y2="190.0" class="grid"/><line x1="74" y1="139.1" x2="926" y2="139.1" class="grid"/><line x1="74" y1="78.0" x2="926" y2="78.0" class="grid"/>
-  <text x="58" y="307.0" text-anchor="end" class="axis">0</text><text x="58" y="245.9" text-anchor="end" class="axis">6</text><text x="58" y="195.0" text-anchor="end" class="axis">11</text><text x="58" y="144.1" text-anchor="end" class="axis">16</text><text x="58" y="83.0" text-anchor="end" class="axis">22</text>
-  <polyline points="74.0,302.0 95.0,291.8 108.9,281.6 115.9,271.5 129.9,261.3 150.8,240.9 206.7,230.7 318.4,220.5 346.4,210.4 374.3,200.2 381.3,190.0 402.2,179.8 430.2,169.6 444.1,159.5 527.9,149.3 548.9,139.1 576.8,128.9 583.8,118.7 653.6,108.5 800.3,98.4 828.2,88.2 912.0,78.0 926.0,78.0" fill="none" stroke="#d8ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="926" y="38" text-anchor="end" class="title">23 ★</text>
+  <line x1="74" y1="302.0" x2="926" y2="302.0" class="grid"/><line x1="74" y1="243.6" x2="926" y2="243.6" class="grid"/><line x1="74" y1="185.1" x2="926" y2="185.1" class="grid"/><line x1="74" y1="136.4" x2="926" y2="136.4" class="grid"/><line x1="74" y1="78.0" x2="926" y2="78.0" class="grid"/>
+  <text x="58" y="307.0" text-anchor="end" class="axis">0</text><text x="58" y="248.6" text-anchor="end" class="axis">6</text><text x="58" y="190.1" text-anchor="end" class="axis">12</text><text x="58" y="141.4" text-anchor="end" class="axis">17</text><text x="58" y="83.0" text-anchor="end" class="axis">23</text>
+  <polyline points="74.0,302.0 95.0,292.3 108.9,282.5 115.9,272.8 129.9,263.0 150.8,243.6 206.7,233.8 318.4,224.1 346.4,214.3 374.3,204.6 381.3,194.9 402.2,185.1 430.2,175.4 444.1,165.7 527.9,155.9 548.9,146.2 576.8,136.4 583.8,126.7 653.6,117.0 800.3,107.2 828.2,97.5 912.0,87.7 926.0,78.0" fill="none" stroke="#d8ff00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="926.0" cy="78.0" r="6" fill="#d8ff00"/>
   <text x="74" y="336" class="axis">2026-08-25</text>
   <text x="926" y="336" text-anchor="end" class="axis">2026-12-25</text>
